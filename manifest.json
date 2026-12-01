@@ -29,5 +29,10 @@
     "version": 1,
     "url": "https://raw.githubusercontent.com/oksanaustenko/gymtracker-lista/main/idee.json",
     "sha256": "c363f0ca7e435fde4cba1172490c957e34b26b1f0fb017b06210911d048f3b89"
+  },
+  "off_config": {
+    "version": 1,
+    "url": "https://raw.githubusercontent.com/oksanaustenko/gymtracker-lista/main/off_config.json",
+    "sha256": "6d776a4d992ea36636109260dc36bd81aa5742e399fa3220142d0c18fefc4830"
   }
 }
