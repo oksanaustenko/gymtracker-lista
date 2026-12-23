@@ -25,6 +25,10 @@ statistiche tecniche (vedi "Fotocamera e scanner").
 - Una scheda condivisa (file `.gymplan` o codice QR) contiene **solo la scheda** (giornate,
   esercizi, serie, ripetizioni, recuperi, note): niente storico, pesi usati, misure,
   alimentazione o dati personali. Esce dal telefono solo quando scegli tu a chi mandarla.
+- **Crea scheda con l'AI** (su Android): l'app prepara una richiesta con le tue scelte e l'elenco degli
+  esercizi ufficiali. L'app non la invia a nessuno: sei tu a copiarla o condividerla con l'assistente
+  che scegli, che la tratta secondo la propria informativa. I tuoi allenamenti delle ultime 4 settimane
+  e i record sono inclusi solo se lo attivi tu.
 - Durante un allenamento le notifiche (e su iPhone la **Live Activity**) mostrano sulla schermata di
   blocco l'esercizio, il peso e il tempo, e permettono di confermare una serie anche con il telefono
   bloccato. Puoi spegnerle nelle impostazioni del telefono.
@@ -169,6 +173,10 @@ scanner uses a Google library, which sends technical statistics to Google (see "
 - A shared plan (`.gymplan` file or QR code) contains **only the plan** (days, exercises, sets,
   repetitions, rests, notes): no history, weights used, measurements, nutrition or personal data.
   It leaves the phone only when you choose whom to send it to.
+- **Create a plan with AI** (on Android): the app prepares a request with your choices and the list of
+  official exercises. The app sends it to no one: you copy it or share it with the assistant you
+  choose, which handles it under its own privacy policy. Your workouts of the last 4 weeks and your
+  records are included only if you turn that on.
 - During a workout the notifications (and the **Live Activity** on iPhone) show the exercise, weight
   and time on the lock screen, and let you confirm a set while the phone is locked. You can turn them
   off in the phone settings.
